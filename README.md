@@ -21,7 +21,7 @@ A [Claude Code](https://claude.com/claude-code) skill that applies to jobs for y
 ## Install
 
 ```bash
-git clone https://github.com/<your-username>/job-applier-skill.git
+git clone https://github.com/salaudeen22/job-applier-skill.git
 mkdir -p ~/.claude/skills
 cp -r job-applier-skill/job-applier ~/.claude/skills/
 cd ~/.claude/skills/job-applier
